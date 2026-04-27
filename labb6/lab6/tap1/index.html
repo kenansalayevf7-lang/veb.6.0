@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Keno</title>
+</head>
+<body>
+
+<table class="keno">
+    <thead>
+        <tr>
+            <th>Məhsul</th>
+            <th>Qiymət</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Laptop</td>
+            <td>1200₼</td>
+            <td><span class="badge available">Mövcud</span></td>
+        </tr>
+      
+    </tbody>
+</table>
+
+<style>
+    .keno { 
+        width: 100%; 
+        border-collapse: collapse; 
+        margin:  20px 0; 
+    }
+    .keno th {
+         background-color:
+         #2c3e50; color:
+         white; padding: 12px; 
+         text-align: left; 
+     }
+    .keno td { 
+        padding: 12px;
+         border-bottom: 1px solid #ddd;
+         }
+    
+    
+    .keno tr:nth-child(even) { 
+        background-color: #f2f2f2;
+     }
+
+    
+    .badge { padding: 5px 12px;
+         border-radius: 15px;
+         color: white; 
+         font-size: 13px;
+         }
+    .available { 
+        background-color: #63d68e;
+     } 
+    .out { 
+        background-color: #e74c3c;
+         }    
+</style>
